@@ -3,8 +3,8 @@
    1. DATA AWAL
 ================================= */
 
-let followers = 125430;
-const followerGoal = 126000;
+let followers = 700;
+const followerGoal = 1000;
 
 
 /* =================================
